@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <title>Smart Task App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+
+    <div class="container">
+
+
+        <!-- ADD CARD -->
+        
+        <div class="card" id="addCard">
+            <h2>Add Tasks</h2>
+            
+
+            <div class="flex">
+
+                <input id="taskInput" placeholder="Enter task . . .">
+
+                <button onclick="addTask()">+</button>
+
+            </div>
+
+            <div id="taskList"></div>
+
+
+            <button class="button_quiz" onclick="goQuiz()">
+
+                Start Quiz →
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- QUIZ CARD -->
+
+        <div class="card hidden" id="quizCard">
+
+
+        
+            <h2>Quiz</h2>
+<section>
+        <article>
+            <h3 >Mood</h3>
+            <div class="Mood">
+            <label><input type="radio" name="q1" value="bad"> Bad</label>
+
+            <label><input type="radio" name="q1" value="medium"> Medium</label>
+
+            <label><input type="radio" name="q1" value="good"> Good</label>
+            </div>
+
+        </article>
+        <article>
+            <h3>Energy</h3>
+            <div class="Energy">
+            <label><input type="radio" name="q2" value="bad"> Low</label>
+
+            <label><input type="radio" name="q2" value="medium"> Medium</label>
+
+            <label><input type="radio" name="q2" value="good"> High</label>
+
+            </div>
+        </article>
+            <article>
+            <h3>Focus</h3>
+            <div class="Focus">
+            <label><input type="radio" name="q3" value="bad"> Bad</label>
+
+            <label><input type="radio" name="q3" value="medium"> Medium</label>
+
+            <label><input type="radio" name="q3" value="good"> Good</label>
+            </div>
+        </article>
+    </section>    
+            <button onclick="showResult()">
+
+                Finish
+
+            </button>
+
+
+        </div>
+
+
+
+        <!-- RESULT CARD -->
+
+        <div class="card hidden" id="resultCard">
+
+            <h2>Selected Tasks</h2>
+
+            <div id="result"></div>
+            <div class="cont_button">
+            <button onclick="restart()">
+
+                Restart
+
+            </button>
+
+        </div>
+        </div>
+
+
+    </div>
+
+
+    <script src="main.js"></script>
+
+
+</body>
+
+</html>

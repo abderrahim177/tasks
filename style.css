@@ -1,0 +1,213 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+
+}
+
+
+body {
+
+    height: 100vh;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    background: linear-gradient(135deg, #667eea, #764ba2);
+
+}
+
+
+.container {
+    width: 600px;
+}
+h2{
+    position: absolute;
+    top: 0;
+    left: 35%;
+    font-size: 40px;
+}
+
+.card {
+    position: relative;
+    background: #ffffff1a;
+
+    backdrop-filter: blur(40px);
+
+    padding: 100px 40px;
+
+    border-radius: 15px;
+
+    color: white;
+
+    animation: fade 0.5s;
+
+}
+
+
+.flex {
+
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 10px;
+
+}
+
+
+.flex input {
+    width: 80%;
+    flex: 1;
+    font-size: 20px;
+    padding: 15px 10px;
+    font-family: system-ui;
+    border: none;
+
+    border-radius: 10px;
+
+}
+
+
+.flex  button {
+
+    
+
+    border: none;
+    font-size: 30px;
+    border-radius: 10px;
+
+    background: #00ffd5;
+
+    cursor: pointer;
+
+    width: 20%;
+    
+    margin-top: 10px;
+
+    transition: 0.3s;
+
+}
+.button_quiz{
+    padding: 10px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #00ffd5;
+    color: white;
+    cursor: pointer;
+
+    width: 100%;
+    font-size: 30px;
+    font-weight: 700;
+    margin-top: 10px;
+    font-family: system-ui;
+    transition: 0.3s;
+}
+
+button:hover {
+
+    transform: scale(1.05);
+
+}
+
+
+.task {
+
+    background: white;
+
+    color: black;
+
+    padding: 10px;
+
+    margin-top: 10px;
+
+    border-radius: 10px;
+
+}
+.Mood{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.Energy{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.Focus{
+    display: flex;
+    flex-direction: column;
+}
+#quizCard section{
+    display: flex;
+    justify-content: space-between;
+}
+#quizCard article{
+    background-color: #1c183435;
+    padding: 40px;
+    border-radius: 15px;
+}
+#quizCard button{
+    width: 100%;
+    margin-top: 30px;
+    padding: 10px;
+    border-radius: 15px;
+    border: none;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: system-ui;
+    background-color: rgb(26, 26, 60);
+    color: white;
+}
+h2{
+   margin: auto; 
+    
+}
+.cont_button{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+#resultCard button{
+    margin: auto;
+    width: 30%;
+    padding: 15px;
+    border-radius: 15px;
+    border: none;
+    background-color: #1a1f36;
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    font-family: system-ui;
+}
+.hidden {
+
+    display: none;
+
+}
+
+
+@keyframes fade {
+
+    from {
+
+        opacity: 0;
+        transform: translateY(20px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
